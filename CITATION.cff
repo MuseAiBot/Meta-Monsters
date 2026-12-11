@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Meta-Monsters, please cite it as below."
+type: software
+title: Meta-Monsters
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "METAMONSTERS — a browser-based creature-taming RPG where Chemical X has leaked and monsters roam."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Meta-Monsters"
+url: "https://museaibot.github.io/Meta-Monsters/"
+license: MIT
+keywords:
+  - creature-taming
+  - game
+  - muse-ai
+  - museai
+  - rpg
+  - museaiagent
+  - museaiagentic
+  - museaiagents
